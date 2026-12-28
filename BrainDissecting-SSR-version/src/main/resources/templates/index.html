@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security"
+>
+
+<head>
+    <title>Brain Dissecting</title>
+    <th:block th:replace="~{fragments/commons::head}"></th:block>
+</head>
+<body>
+<th:block th:replace="~{fragments/commons::nav}"></th:block>
+<div class="container-fluid bg-text mt-md-5 border-0">
+    <h5 class="text-center text-white mt-5">Welcome to Brain Dissecting <th:block th:text="${welcomeMessage}"></th:block></h5>
+    <p class="lead text-light mt-4">
+        Dive deep into the world of knowledge with <span class="font-weight-bold font-italic">**Brain Dissecting**</span>. Whether you are a tech enthusiast, a science geek, or someone with an insatiable curiosity, this is your space to explore, learn, and grow.
+    </p>
+    <p class="text-white mt-3">
+        Here, you can browse through a vast collection of articles, each carefully curated to stimulate your intellect and broaden your horizons. Join our community, save your favorite articles, and even contribute your thoughts through comments.
+    </p>
+    <p class="text-white font-weight-bold mt-4">
+        **Key Features**:
+    </p>
+    <ul class="list-group list-group-flush">
+        <li class="list-group-item bg-transparent text-light">Discover insightful articles on a wide range of topics</li>
+        <li class="list-group-item bg-transparent text-light">Save and manage your favorite content</li>
+        <li class="list-group-item bg-transparent text-light">Engage with the community by commenting on articles</li>
+    </ul>
+    <p class="text-light mt-4">
+        Already have an account? Log in now to unlock a vast collection of scientific articles, tailored to ignite your curiosity and expand your knowledge <a href="/users/login" class="btn btn-primary">Login</a>
+    </p>
+    <p class="text-light mt-4">
+        New here? Register today to join a community of knowledge seekers, explore groundbreaking content, save your favorites, and share your insights <a href="/users/register" class="btn btn-primary">Join Us Today!</a>
+    </p>
+</div>
+
+<div>
+    <footer> </footer>
+</div>
+
+</body>
+</html>
